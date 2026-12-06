@@ -136,7 +136,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.3,
+        "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -499,7 +499,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1016,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -510,31 +510,35 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "track_width": 0.1016,
+        "via_diameter": 0.45,
+        "via_drill": 0.25,
         "wire_width": 6
       },
       {
+        "clearance": 0.1016,
         "name": "1V8_Logic",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
-        "schematic_color": "rgb(52, 119, 18)"
-      },
-      {
-        "name": "3V3_Logic",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgb(248, 31, 255)"
+        "schematic_color": "rgb(52, 119, 18)",
+        "track_width": 0.1016
       },
       {
         "clearance": 0.1016,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "name": "3V3_Logic",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(248, 31, 255)",
+        "track_width": 0.1016
+      },
+      {
+        "clearance": 0.1016,
+        "diff_pair_gap": 0.1016,
+        "diff_pair_width": 0.12573,
         "microvia_diameter": 0.45,
         "microvia_drill": 0.25,
         "name": "PCIe_85R",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(172, 41, 255)",
         "priority": 3,
         "schematic_color": "rgb(40, 39, 255)",
         "track_width": 0.1016,
@@ -553,16 +557,18 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.117348,
+        "track_width": 0.1016,
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
+        "clearance": 0.1016,
         "name": "eDP_100R",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
-        "schematic_color": "rgb(255, 93, 17)"
+        "schematic_color": "rgb(255, 93, 17)",
+        "track_width": 0.1016
       }
     ],
     "meta": {
@@ -708,6 +714,9 @@
       "PEG_CTX_GRX_15P": [
         "PCIe_85R"
       ],
+      "PEG_CTX_GRX_1N": [
+        "PCIe_85R"
+      ],
       "PEG_CTX_GRX_1P": [
         "PCIe_85R"
       ],
@@ -827,6 +836,10 @@
       {
         "netclass": "3V3_Logic",
         "pattern": "DGFF_CLK_~{REQ}"
+      },
+      {
+        "netclass": "PCIe_85R",
+        "pattern": "/PET*"
       }
     ]
   },

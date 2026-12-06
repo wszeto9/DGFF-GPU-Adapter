@@ -5657,6 +5657,154 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "jlcpcb-basic-capacitor:0402,220nF,16V,X7R "
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 1.71 0.508 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "0402,220nF,16V,X7R"
+				(at 1.71 -1.016 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "C_0402_1005Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" "C16772"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 0.001 0.001)
+					)
+					(hide yes)
+				)
+			)
+			(property "MFG" "Samsung Electro-Mechanics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 0.001 0.001)
+					)
+					(hide yes)
+				)
+			)
+			(property "MFGPN" "CL05B224KO5NNNC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 0.001 0.001)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402,220nF,16V,X7R _0_0"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "jlcpcb-basic-capacitor:0603,1nF,50V,X7R "
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7425,13 +7573,23 @@
 	)
 	(text "TODO: Add 220nF AC Coupling"
 		(exclude_from_sim no)
-		(at 352.552 231.394 0)
+		(at 319.532 231.394 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "a2b9c8a7-2314-4a80-b58b-4cd026680868")
+	)
+	(text "P/N swap for routing ease"
+		(exclude_from_sim no)
+		(at 429.006 186.944 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cddde962-7d6e-4dab-af8f-8739f23deedf")
 	)
 	(text "CHANGELOG/NOTES\n\nREV A: "
 		(exclude_from_sim no)
@@ -8136,7 +8294,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 144.78) (xy 359.41 144.78)
+			(xy 323.85 144.78) (xy 331.47 144.78)
 		)
 		(stroke
 			(width 0)
@@ -8216,6 +8374,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.36 152.4) (xy 359.41 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0791fa08-8faf-4ff2-9fe0-8f23c32dad37")
+	)
+	(wire
+		(pts
 			(xy 393.7 208.28) (xy 389.89 208.28)
 		)
 		(stroke
@@ -8236,7 +8404,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 220.98) (xy 359.41 220.98)
+			(xy 323.85 220.98) (xy 331.4416 220.98)
 		)
 		(stroke
 			(width 0)
@@ -8346,7 +8514,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 170.18) (xy 359.41 170.18)
+			(xy 323.85 170.18) (xy 331.47 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8433,6 +8601,26 @@
 			(type default)
 		)
 		(uuid "16b2b507-575a-4c86-a664-65666540420b")
+	)
+	(wire
+		(pts
+			(xy 336.55 185.42) (xy 359.41 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "175da96d-c432-4646-916b-c8e60fe47e18")
+	)
+	(wire
+		(pts
+			(xy 340.36 213.36) (xy 359.41 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "188415b4-810d-4070-a652-6b25a4054cd2")
 	)
 	(wire
 		(pts
@@ -8646,7 +8834,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 187.96) (xy 359.41 187.96)
+			(xy 323.85 187.96) (xy 335.28 187.96)
 		)
 		(stroke
 			(width 0)
@@ -8716,6 +8904,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.5216 220.98) (xy 359.41 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4a3960-4bf8-4dd4-aade-5f9eabc86c57")
+	)
+	(wire
+		(pts
 			(xy 167.64 163.83) (xy 162.56 163.83)
 		)
 		(stroke
@@ -8723,6 +8921,16 @@
 			(type default)
 		)
 		(uuid "2a517e8d-3029-4124-9edf-a43bc5a30e6e")
+	)
+	(wire
+		(pts
+			(xy 336.55 144.78) (xy 359.41 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a522829-fca5-42c2-804d-43b3c9f635dd")
 	)
 	(wire
 		(pts
@@ -8816,6 +9024,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 154.94) (xy 359.41 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ef6410a-12b7-4224-ae4f-3308936d7601")
+	)
+	(wire
+		(pts
 			(xy 81.28 102.87) (xy 72.39 102.87)
 		)
 		(stroke
@@ -8896,6 +9114,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.36 182.88) (xy 359.41 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3407e503-1287-47f9-af2e-a9e8e613a31c")
+	)
+	(wire
+		(pts
 			(xy 167.64 115.57) (xy 162.56 115.57)
 		)
 		(stroke
@@ -8906,7 +9134,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 167.64) (xy 359.41 167.64)
+			(xy 323.85 167.64) (xy 335.28 167.64)
 		)
 		(stroke
 			(width 0)
@@ -8926,7 +9154,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 157.48) (xy 359.41 157.48)
+			(xy 323.85 157.48) (xy 335.28 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8983,6 +9211,16 @@
 			(type default)
 		)
 		(uuid "391f833f-4838-4eb0-8287-982b3cf96cdf")
+	)
+	(wire
+		(pts
+			(xy 340.36 198.12) (xy 359.41 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "392a8a52-e2aa-487a-8ebd-9b063be941ce")
 	)
 	(wire
 		(pts
@@ -9056,7 +9294,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 182.88) (xy 359.41 182.88)
+			(xy 323.85 182.88) (xy 335.28 182.88)
 		)
 		(stroke
 			(width 0)
@@ -9166,7 +9404,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 205.74) (xy 359.41 205.74)
+			(xy 323.85 205.74) (xy 331.5305 205.74)
 		)
 		(stroke
 			(width 0)
@@ -9256,7 +9494,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 147.32) (xy 359.41 147.32)
+			(xy 323.85 147.32) (xy 335.28 147.32)
 		)
 		(stroke
 			(width 0)
@@ -9273,6 +9511,16 @@
 			(type default)
 		)
 		(uuid "47583c67-bd47-4c6d-b956-0e9e686c7fbd")
+	)
+	(wire
+		(pts
+			(xy 336.55 195.58) (xy 359.41 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4793b99f-716d-4030-afae-e8b2ca2abcac")
 	)
 	(wire
 		(pts
@@ -9336,6 +9584,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.6105 205.74) (xy 359.41 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b028867-9bf9-443e-8266-be2921207325")
+	)
+	(wire
+		(pts
 			(xy 137.16 233.68) (xy 137.16 232.41)
 		)
 		(stroke
@@ -9396,7 +9654,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 175.26) (xy 359.41 175.26)
+			(xy 323.85 175.26) (xy 331.47 175.26)
 		)
 		(stroke
 			(width 0)
@@ -9596,7 +9854,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 213.36) (xy 359.41 213.36)
+			(xy 323.85 213.36) (xy 335.28 213.36)
 		)
 		(stroke
 			(width 0)
@@ -9686,7 +9944,17 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 198.12) (xy 359.41 198.12)
+			(xy 340.36 157.48) (xy 359.41 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd59362-6298-4aaf-aa6c-59f2c797ad86")
+	)
+	(wire
+		(pts
+			(xy 323.85 198.12) (xy 335.28 198.12)
 		)
 		(stroke
 			(width 0)
@@ -9723,6 +9991,16 @@
 			(type default)
 		)
 		(uuid "5f1b75a6-1118-46cb-a331-16bd4a7bc213")
+	)
+	(wire
+		(pts
+			(xy 340.36 193.04) (xy 359.41 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f9de0ce-61e8-4fda-8836-587d91e5ab65")
 	)
 	(wire
 		(pts
@@ -9896,6 +10174,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 190.5) (xy 359.41 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6894dd83-26a4-4733-b5b8-d4902fa10b00")
+	)
+	(wire
+		(pts
 			(xy 35.56 133.35) (xy 40.64 133.35)
 		)
 		(stroke
@@ -9956,6 +10244,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.36 177.8) (xy 359.41 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cb71db4-4c03-43b8-ac98-ec17cbeafd8e")
+	)
+	(wire
+		(pts
 			(xy 125.73 85.09) (xy 130.81 85.09)
 		)
 		(stroke
@@ -9996,7 +10294,17 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 193.04) (xy 359.41 193.04)
+			(xy 336.55 165.1) (xy 359.41 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e261ad1-fdce-4c36-b03c-9be07659244e")
+	)
+	(wire
+		(pts
+			(xy 323.85 193.04) (xy 335.28 193.04)
 		)
 		(stroke
 			(width 0)
@@ -10026,7 +10334,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 152.4) (xy 359.41 152.4)
+			(xy 323.85 152.4) (xy 335.28 152.4)
 		)
 		(stroke
 			(width 0)
@@ -10063,6 +10371,16 @@
 			(type default)
 		)
 		(uuid "7087113c-b0f3-444d-be8f-e7d5298362b8")
+	)
+	(wire
+		(pts
+			(xy 340.4205 208.28) (xy 359.41 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70a2cdb8-53dd-4e3f-9f7f-34dec9932964")
 	)
 	(wire
 		(pts
@@ -10166,7 +10484,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 160.02) (xy 359.41 160.02)
+			(xy 323.85 160.02) (xy 331.47 160.02)
 		)
 		(stroke
 			(width 0)
@@ -10246,7 +10564,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 190.5) (xy 359.41 190.5)
+			(xy 323.85 190.5) (xy 331.47 190.5)
 		)
 		(stroke
 			(width 0)
@@ -10323,6 +10641,26 @@
 			(type default)
 		)
 		(uuid "7c0e1a9f-bb12-46f9-ac78-6db9db4cbc72")
+	)
+	(wire
+		(pts
+			(xy 336.55 160.02) (xy 359.41 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c5f81d3-d929-4b95-b8dd-ddd257206326")
+	)
+	(wire
+		(pts
+			(xy 336.55 170.18) (xy 359.41 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d0bbe9b-d3ba-448e-b677-a00190b74d49")
 	)
 	(wire
 		(pts
@@ -10406,6 +10744,16 @@
 	)
 	(wire
 		(pts
+			(xy 340.3316 223.52) (xy 359.41 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "830236cf-274e-4c1a-acf5-a74d534956b4")
+	)
+	(wire
+		(pts
 			(xy 128.27 128.27) (xy 128.27 135.89)
 		)
 		(stroke
@@ -10466,7 +10814,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 215.9) (xy 359.41 215.9)
+			(xy 323.85 215.9) (xy 331.47 215.9)
 		)
 		(stroke
 			(width 0)
@@ -10533,6 +10881,16 @@
 			(type default)
 		)
 		(uuid "8bb0acbf-4d6f-4db9-b138-7dbaead76227")
+	)
+	(wire
+		(pts
+			(xy 340.36 187.96) (xy 359.41 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bdbb69b-1d2e-45bf-a0be-71f5aa5e3553")
 	)
 	(wire
 		(pts
@@ -10676,7 +11034,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 180.34) (xy 359.41 180.34)
+			(xy 323.85 180.34) (xy 331.47 180.34)
 		)
 		(stroke
 			(width 0)
@@ -10806,7 +11164,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 218.44) (xy 359.41 218.44)
+			(xy 323.85 218.44) (xy 335.28 218.44)
 		)
 		(stroke
 			(width 0)
@@ -10823,6 +11181,16 @@
 			(type default)
 		)
 		(uuid "9a28ac32-422c-4ecc-9a19-02c4cecf67c7")
+	)
+	(wire
+		(pts
+			(xy 336.55 215.9) (xy 359.41 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a85e3f5-e1e1-4b2e-9979-21dc00ce64ae")
 	)
 	(wire
 		(pts
@@ -10936,7 +11304,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 162.56) (xy 359.41 162.56)
+			(xy 323.85 162.56) (xy 335.28 162.56)
 		)
 		(stroke
 			(width 0)
@@ -11056,7 +11424,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 210.82) (xy 359.41 210.82)
+			(xy 323.85 210.82) (xy 331.47 210.82)
 		)
 		(stroke
 			(width 0)
@@ -11093,6 +11461,16 @@
 			(type default)
 		)
 		(uuid "aa5cd34c-c477-433f-a8fb-21044c57eadf")
+	)
+	(wire
+		(pts
+			(xy 340.36 203.2) (xy 359.41 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab8fef0b-1342-4bb1-9be7-0e09b8261288")
 	)
 	(wire
 		(pts
@@ -11156,7 +11534,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 200.66) (xy 359.41 200.66)
+			(xy 323.85 200.66) (xy 331.47 200.66)
 		)
 		(stroke
 			(width 0)
@@ -11213,6 +11591,16 @@
 			(type default)
 		)
 		(uuid "b0e732da-14cf-41be-a8f3-f9ee9d9b7b2a")
+	)
+	(wire
+		(pts
+			(xy 336.55 180.34) (xy 359.41 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b15fe706-824c-4854-927c-37b91265e382")
 	)
 	(wire
 		(pts
@@ -11326,7 +11714,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 203.2) (xy 359.41 203.2)
+			(xy 323.85 203.2) (xy 335.28 203.2)
 		)
 		(stroke
 			(width 0)
@@ -11486,7 +11874,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 149.86) (xy 359.41 149.86)
+			(xy 323.85 149.86) (xy 331.47 149.86)
 		)
 		(stroke
 			(width 0)
@@ -11506,7 +11894,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 165.1) (xy 359.41 165.1)
+			(xy 323.85 165.1) (xy 331.47 165.1)
 		)
 		(stroke
 			(width 0)
@@ -11636,7 +12024,17 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 208.28) (xy 359.41 208.28)
+			(xy 340.36 162.56) (xy 359.41 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c41ab7fc-c0a4-4e3a-98cc-d7032bbeb162")
+	)
+	(wire
+		(pts
+			(xy 323.85 208.28) (xy 335.3405 208.28)
 		)
 		(stroke
 			(width 0)
@@ -11796,6 +12194,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 200.66) (xy 359.41 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccb4144b-8b75-466f-b5e1-9f172f286c43")
+	)
+	(wire
+		(pts
 			(xy 393.7 154.94) (xy 389.89 154.94)
 		)
 		(stroke
@@ -11803,6 +12211,16 @@
 			(type default)
 		)
 		(uuid "ccc2522a-9b04-4ae1-a73e-921544d232ef")
+	)
+	(wire
+		(pts
+			(xy 336.55 210.82) (xy 359.41 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd30f786-39a0-43ce-9291-6f6cf89c8cd7")
 	)
 	(wire
 		(pts
@@ -11893,6 +12311,16 @@
 			(type default)
 		)
 		(uuid "d29f4f17-d44c-4272-9e31-d8a5c72f47aa")
+	)
+	(wire
+		(pts
+			(xy 336.55 175.26) (xy 359.41 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d364cf53-d5d5-4604-a5c5-3fbdc6c920dd")
 	)
 	(wire
 		(pts
@@ -12006,7 +12434,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 177.8) (xy 359.41 177.8)
+			(xy 323.85 177.8) (xy 335.28 177.8)
 		)
 		(stroke
 			(width 0)
@@ -12106,7 +12534,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 195.58) (xy 359.41 195.58)
+			(xy 323.85 195.58) (xy 331.47 195.58)
 		)
 		(stroke
 			(width 0)
@@ -12156,6 +12584,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 149.86) (xy 359.41 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e34f3d73-55c9-4958-98e3-8c70c93320c5")
+	)
+	(wire
+		(pts
 			(xy 217.17 105.41) (xy 219.71 105.41)
 		)
 		(stroke
@@ -12163,6 +12601,16 @@
 			(type default)
 		)
 		(uuid "e40f2765-3fe7-424d-adce-471dced84233")
+	)
+	(wire
+		(pts
+			(xy 340.36 147.32) (xy 359.41 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4dde8c5-e0be-49a3-8e5b-56b76be3f6ef")
 	)
 	(wire
 		(pts
@@ -12246,7 +12694,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 223.52) (xy 359.41 223.52)
+			(xy 323.85 223.52) (xy 335.2516 223.52)
 		)
 		(stroke
 			(width 0)
@@ -12266,7 +12714,17 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 185.42) (xy 359.41 185.42)
+			(xy 340.36 218.44) (xy 359.41 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9c6d41e-1073-45af-aa4b-d2ad8e673d7c")
+	)
+	(wire
+		(pts
+			(xy 323.85 185.42) (xy 331.47 185.42)
 		)
 		(stroke
 			(width 0)
@@ -12293,6 +12751,16 @@
 			(type default)
 		)
 		(uuid "ebc86d84-eccf-4b01-aed9-7809dea34fd2")
+	)
+	(wire
+		(pts
+			(xy 340.36 167.64) (xy 359.41 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec858624-14f9-4ee9-9052-1bbf12991524")
 	)
 	(wire
 		(pts
@@ -12356,7 +12824,7 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 172.72) (xy 359.41 172.72)
+			(xy 323.85 172.72) (xy 335.28 172.72)
 		)
 		(stroke
 			(width 0)
@@ -12436,13 +12904,23 @@
 	)
 	(wire
 		(pts
-			(xy 356.87 154.94) (xy 359.41 154.94)
+			(xy 323.85 154.94) (xy 331.47 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f48e0b47-c0dc-4a12-94d2-2e24a8c3cb35")
+	)
+	(wire
+		(pts
+			(xy 340.36 172.72) (xy 359.41 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f543eb1c-7fc8-43a6-bd07-2a2a6f532508")
 	)
 	(wire
 		(pts
@@ -12614,6 +13092,46 @@
 		)
 		(uuid "0046945b-6137-49b0-9b46-b467f139a1df")
 	)
+	(label "PET10_P"
+		(at 359.41 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "032383bb-1c69-4fbf-addc-e8049a340700")
+	)
+	(label "PET12_N"
+		(at 359.41 208.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "05d82706-c6b2-4038-b775-d9cb101ab87c")
+	)
+	(label "PET7_N"
+		(at 359.41 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "080325ec-885c-4e9f-bd4a-37c2172c873a")
+	)
+	(label "PET9_N"
+		(at 359.41 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "080b4ccc-a4a7-404c-8091-48d5995a70a5")
+	)
 	(label "DGPU_~{TYPE}_5V"
 		(at 20.32 172.72 0)
 		(effects
@@ -12623,6 +13141,176 @@
 			(justify left bottom)
 		)
 		(uuid "08870d69-4293-47ff-ba4f-b62fc4a4a781")
+	)
+	(label "PET13_P"
+		(at 359.41 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1006b678-a7ed-4067-8107-2b552345515d")
+	)
+	(label "PET4_P"
+		(at 359.41 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "152bebf6-7154-4376-892f-fd2a8e0ce35f")
+	)
+	(label "PET8_N"
+		(at 359.41 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16f9e3fb-c01c-4b85-8564-03dd27fec7d1")
+	)
+	(label "PET8_P"
+		(at 359.41 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e2d1986-c51a-4537-b2ab-77a9384679ab")
+	)
+	(label "PET12_P"
+		(at 359.41 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "39f4e0d2-b689-41eb-8655-4af307f70de2")
+	)
+	(label "PET3_N"
+		(at 359.41 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49fa4635-3b87-4a34-8b26-a04467a99aae")
+	)
+	(label "PET7_P"
+		(at 359.41 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "500f621c-4581-4ffb-8809-16782434bab5")
+	)
+	(label "PET5_P"
+		(at 359.41 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5349a8fb-70c5-4985-b426-28e4b2336055")
+	)
+	(label "PET11_P"
+		(at 359.41 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5d522390-0ef0-429e-94ca-b9b69b3f929b")
+	)
+	(label "PET15_N"
+		(at 359.41 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f8db4fa-872a-4955-a247-781443f7066b")
+	)
+	(label "PET9_P"
+		(at 359.41 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5fc2b517-3478-45dc-8fad-e70c5f932cfc")
+	)
+	(label "PET3_P"
+		(at 359.41 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "623c9a27-f1a0-44ba-a96c-3183df55a9b5")
+	)
+	(label "PET6_P"
+		(at 359.41 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b18189c-4b9b-4300-9892-c2d9fe6308b2")
+	)
+	(label "PET11_N"
+		(at 359.41 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d2976b5-3a68-4e3a-95e0-11980f506d12")
+	)
+	(label "PET1_N"
+		(at 359.41 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e0c4ab1-8383-4002-9531-ef848fdeb431")
+	)
+	(label "PET13_N"
+		(at 359.41 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "84d9b135-37ed-4248-8f59-8e31ef25f545")
+	)
+	(label "PET14_N"
+		(at 359.41 218.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9272d5b0-4248-4c1e-87d3-69520c9cbc71")
 	)
 	(label "DGPU_PEX_~{RST}_D"
 		(at 254 220.98 180)
@@ -12634,6 +13322,26 @@
 		)
 		(uuid "9bc375e5-f5f6-47a4-9a9d-18416704dc4e")
 	)
+	(label "PET10_N"
+		(at 359.41 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0c8bbbd-6e84-4b92-b773-ae67a32c4c2d")
+	)
+	(label "PET0_N"
+		(at 359.41 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b130e683-e0b9-4c2b-82f8-4c2c8dd212fb")
+	)
 	(label "DGPU_~{TYPE}_5V"
 		(at 27.94 194.31 0)
 		(effects
@@ -12643,6 +13351,96 @@
 			(justify left bottom)
 		)
 		(uuid "b1d288d3-31f8-44c4-95a5-5dd510fc4a50")
+	)
+	(label "PET2_P"
+		(at 359.41 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c862a527-1623-4f6d-a7b8-0a4a5467b4f1")
+	)
+	(label "PET2_N"
+		(at 359.41 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0763dca-eabf-4d98-bf56-be21acd1cae0")
+	)
+	(label "PET1_P"
+		(at 359.41 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0c1794e-13f8-4934-9992-fa75d1ee367d")
+	)
+	(label "PET4_N"
+		(at 359.41 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3996792-8417-47c9-bb88-f18ca7a6050d")
+	)
+	(label "PET14_P"
+		(at 359.41 215.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d66af6f0-0ee8-4d79-b711-fbbf53d4c861")
+	)
+	(label "PET6_N"
+		(at 359.41 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee1af5bb-c89f-484e-a4d8-efdc29a269ae")
+	)
+	(label "PET5_N"
+		(at 359.41 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f60a9f25-e793-40a8-9cba-2d619812fe7c")
+	)
+	(label "PET15_P"
+		(at 359.41 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f8b83471-46e5-4fe5-a6b9-6b2696862005")
+	)
+	(label "PET0_P"
+		(at 359.41 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe5c47c8-d0e1-4baf-bede-2fac624deabe")
 	)
 	(global_label "PEG_CTX_GRX_1P"
 		(shape input)
@@ -12888,7 +13686,7 @@
 	)
 	(global_label "PEG_CTX_GRX_5N"
 		(shape input)
-		(at 356.87 172.72 180)
+		(at 323.85 172.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12898,7 +13696,7 @@
 		)
 		(uuid "11f00c00-4932-4c50-9727-2d10a2dccd31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 172.72 0)
+			(at 304.5364 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13020,7 +13818,7 @@
 	)
 	(global_label "PEG_CTX_GRX_10N"
 		(shape input)
-		(at 356.87 198.12 180)
+		(at 323.85 198.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13030,7 +13828,7 @@
 		)
 		(uuid "1ce2e2a6-1a7d-49dc-9239-f266992e7fbc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 198.12 0)
+			(at 303.3269 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13108,7 +13906,7 @@
 	)
 	(global_label "PEG_CTX_GRX_7N"
 		(shape input)
-		(at 356.87 182.88 180)
+		(at 323.85 180.34 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13118,7 +13916,7 @@
 		)
 		(uuid "1f9dbd31-744e-430e-913e-8d2f220a6eea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 182.88 0)
+			(at 304.5969 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13152,7 +13950,7 @@
 	)
 	(global_label "PEG_CTX_GRX_1P"
 		(shape input)
-		(at 356.87 149.86 180)
+		(at 323.85 149.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13162,7 +13960,7 @@
 		)
 		(uuid "21412c03-4395-4e8d-9da1-564e25af948a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 149.86 0)
+			(at 304.5969 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13240,7 +14038,7 @@
 	)
 	(global_label "PEG_CRX_GTX_5P"
 		(shape input)
-		(at 393.7 170.18 0)
+		(at 393.7 172.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13250,7 +14048,7 @@
 		)
 		(uuid "26fb3b01-13eb-4422-8546-67dc86da6d62")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 170.18 0)
+			(at 413.0136 172.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13262,7 +14060,7 @@
 	)
 	(global_label "PEG_CRX_GTX_10P"
 		(shape input)
-		(at 393.7 195.58 0)
+		(at 393.7 198.12 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13272,7 +14070,7 @@
 		)
 		(uuid "27e50692-404c-43d0-8275-ecee0ec40114")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 414.1626 195.58 0)
+			(at 414.2231 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13350,7 +14148,7 @@
 	)
 	(global_label "PEG_CTX_GRX_14N"
 		(shape input)
-		(at 356.87 218.44 180)
+		(at 323.85 215.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13360,7 +14158,7 @@
 		)
 		(uuid "2db56c7d-feee-4f17-b2e2-8e6fdc22ca39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 218.44 0)
+			(at 303.3874 215.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13438,7 +14236,7 @@
 	)
 	(global_label "PEG_CTX_GRX_0P"
 		(shape input)
-		(at 356.87 144.78 180)
+		(at 323.85 144.78 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13448,7 +14246,7 @@
 		)
 		(uuid "323b499c-39b9-427d-ab5b-3c5a6965df59")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 144.78 0)
+			(at 304.5969 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13482,7 +14280,7 @@
 	)
 	(global_label "PEG_CTX_GRX_10P"
 		(shape input)
-		(at 356.87 195.58 180)
+		(at 323.85 195.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13492,7 +14290,7 @@
 		)
 		(uuid "34b740ef-dfd4-4fa3-9bc3-c4df10253409")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 195.58 0)
+			(at 303.3874 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13526,7 +14324,7 @@
 	)
 	(global_label "PEG_CRX_GTX_7N"
 		(shape input)
-		(at 393.7 182.88 0)
+		(at 393.7 180.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13536,7 +14334,7 @@
 		)
 		(uuid "365a46d0-1eda-4500-bcae-eb45849c6dcd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 182.88 0)
+			(at 412.9531 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13548,7 +14346,7 @@
 	)
 	(global_label "PEG_CTX_GRX_13N"
 		(shape input)
-		(at 356.87 213.36 180)
+		(at 323.85 213.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13558,7 +14356,7 @@
 		)
 		(uuid "365c9e8a-a56f-424a-9c63-6d0309a02658")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 213.36 0)
+			(at 303.3269 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13768,7 +14566,7 @@
 	)
 	(global_label "PEG_CRX_GTX_3N"
 		(shape input)
-		(at 393.7 162.56 0)
+		(at 393.7 160.02 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13778,7 +14576,7 @@
 		)
 		(uuid "4b1cc104-71e5-4acf-ab91-0fe0888b0fb6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 162.56 0)
+			(at 412.9531 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13856,7 +14654,7 @@
 	)
 	(global_label "PEG_CRX_GTX_8P"
 		(shape input)
-		(at 393.7 185.42 0)
+		(at 393.7 187.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13866,7 +14664,7 @@
 		)
 		(uuid "50c220e8-fbbb-4507-ba95-d1ca254070a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 185.42 0)
+			(at 413.0136 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13878,7 +14676,7 @@
 	)
 	(global_label "PEG_CRX_GTX_4N"
 		(shape input)
-		(at 393.7 167.64 0)
+		(at 393.7 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13888,7 +14686,7 @@
 		)
 		(uuid "5129a605-ff23-448f-89ea-89e83bc9e9ca")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 167.64 0)
+			(at 412.9531 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13922,7 +14720,7 @@
 	)
 	(global_label "PEG_CTX_GRX_6N"
 		(shape input)
-		(at 356.87 177.8 180)
+		(at 323.85 175.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13932,7 +14730,7 @@
 		)
 		(uuid "5224bee4-13a8-4818-9cf3-115b6131f42a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 177.8 0)
+			(at 304.5969 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14208,7 +15006,7 @@
 	)
 	(global_label "PEG_CTX_GRX_11N"
 		(shape input)
-		(at 356.87 203.2 180)
+		(at 323.85 203.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14218,7 +15016,7 @@
 		)
 		(uuid "5f285ec3-4d7d-4382-b1d8-56f83bc5acbf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 203.2 0)
+			(at 303.3269 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14428,7 +15226,7 @@
 	)
 	(global_label "PEG_CRX_GTX_10N"
 		(shape input)
-		(at 393.7 198.12 0)
+		(at 393.7 195.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14438,7 +15236,7 @@
 		)
 		(uuid "6aa301b2-a622-4c28-a254-0a679a686568")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 414.2231 198.12 0)
+			(at 414.1626 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14494,7 +15292,7 @@
 	)
 	(global_label "PEG_CTX_GRX_14P"
 		(shape input)
-		(at 356.87 215.9 180)
+		(at 323.85 218.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14504,7 +15302,7 @@
 		)
 		(uuid "6ea2eb5d-6c16-404d-9b2d-12e24a6a406a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 215.9 0)
+			(at 303.3269 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14516,7 +15314,7 @@
 	)
 	(global_label "PEG_CTX_GRX_4N"
 		(shape input)
-		(at 356.87 167.64 180)
+		(at 323.85 167.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14526,7 +15324,7 @@
 		)
 		(uuid "6ea9f45e-0fc1-4948-ad2b-1f5bd8be9606")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 167.64 0)
+			(at 304.5364 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14648,7 +15446,7 @@
 	)
 	(global_label "PEG_CTX_GRX_9P"
 		(shape input)
-		(at 356.87 190.5 180)
+		(at 323.85 190.5 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14658,7 +15456,7 @@
 		)
 		(uuid "71e80254-0e44-4bba-8ca6-74a420424684")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 190.5 0)
+			(at 304.5969 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14758,7 +15556,7 @@
 	)
 	(global_label "PEG_CTX_GRX_13P"
 		(shape input)
-		(at 356.87 210.82 180)
+		(at 323.85 210.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14768,7 +15566,7 @@
 		)
 		(uuid "7b0abad6-bc2a-4593-b224-f23f21445e0b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 210.82 0)
+			(at 303.3874 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14912,7 +15710,7 @@
 	)
 	(global_label "PEG_CTX_GRX_2N"
 		(shape input)
-		(at 356.87 157.48 180)
+		(at 323.85 154.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14922,7 +15720,7 @@
 		)
 		(uuid "8428e0de-7051-4241-8588-21591889651e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 157.48 0)
+			(at 304.5969 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14956,7 +15754,7 @@
 	)
 	(global_label "PEG_CTX_GRX_6P"
 		(shape input)
-		(at 356.87 175.26 180)
+		(at 323.85 177.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14966,7 +15764,7 @@
 		)
 		(uuid "86c8b448-c4b9-4aea-943c-cc3359cf760d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 175.26 0)
+			(at 304.5364 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15088,7 +15886,7 @@
 	)
 	(global_label "PEG_CRX_GTX_3P"
 		(shape input)
-		(at 393.7 160.02 0)
+		(at 393.7 162.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15098,7 +15896,7 @@
 		)
 		(uuid "8adf7f27-3f7c-4c90-be43-303116428964")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 160.02 0)
+			(at 413.0136 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15132,7 +15930,7 @@
 	)
 	(global_label "PEG_CTX_GRX_8N"
 		(shape input)
-		(at 356.87 187.96 180)
+		(at 323.85 187.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15142,7 +15940,7 @@
 		)
 		(uuid "8c92f6bd-0149-401b-8608-589be386b4da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 187.96 0)
+			(at 304.5364 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15198,7 +15996,7 @@
 	)
 	(global_label "PEG_CRX_GTX_6P"
 		(shape input)
-		(at 393.7 175.26 0)
+		(at 393.7 177.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15208,7 +16006,7 @@
 		)
 		(uuid "90a7a658-d210-40cf-9620-5a997e1885ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 175.26 0)
+			(at 413.0136 177.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15264,7 +16062,7 @@
 	)
 	(global_label "PEG_CTX_GRX_12P"
 		(shape input)
-		(at 356.87 205.74 180)
+		(at 323.85 205.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15274,7 +16072,7 @@
 		)
 		(uuid "92b8fbd5-3aab-4c69-9a68-2cd70f88aed1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 205.74 0)
+			(at 303.3874 205.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15286,7 +16084,7 @@
 	)
 	(global_label "PEG_CTX_GRX_2P"
 		(shape input)
-		(at 356.87 154.94 180)
+		(at 323.85 157.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15296,7 +16094,7 @@
 		)
 		(uuid "95f0693a-26f4-4616-9c4f-2fa5b521755c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 154.94 0)
+			(at 304.5364 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15308,7 +16106,7 @@
 	)
 	(global_label "PEG_CTX_GRX_8P"
 		(shape input)
-		(at 356.87 185.42 180)
+		(at 323.85 185.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15318,7 +16116,7 @@
 		)
 		(uuid "964712df-c4dd-4c98-9f51-fc87db4ebd72")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 185.42 0)
+			(at 304.5969 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15330,7 +16128,7 @@
 	)
 	(global_label "PEG_CRX_GTX_6N"
 		(shape input)
-		(at 393.7 177.8 0)
+		(at 393.7 175.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15340,7 +16138,7 @@
 		)
 		(uuid "9a82eb1f-8788-4de0-b12b-ec6c6ab690f4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 177.8 0)
+			(at 412.9531 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15352,7 +16150,7 @@
 	)
 	(global_label "PEG_CTX_GRX_12N"
 		(shape input)
-		(at 356.87 208.28 180)
+		(at 323.85 208.28 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15362,7 +16160,7 @@
 		)
 		(uuid "9c319ecd-86f7-40f2-9d8f-39c4678c762f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 208.28 0)
+			(at 303.3269 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15570,9 +16368,9 @@
 			)
 		)
 	)
-	(global_label "PEG_CTX_GRX__1N"
+	(global_label "PEG_CTX_GRX_1N"
 		(shape input)
-		(at 356.87 152.4 180)
+		(at 323.85 152.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15582,7 +16380,7 @@
 		)
 		(uuid "a92ea7d5-a226-4ed5-a467-890d08ab3263")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.5888 152.4 0)
+			(at 304.5364 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15704,7 +16502,7 @@
 	)
 	(global_label "PEG_CTX_GRX_7P"
 		(shape input)
-		(at 356.87 180.34 180)
+		(at 323.85 182.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15714,7 +16512,7 @@
 		)
 		(uuid "b437f167-ca47-47ce-a883-a611f0884a55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 180.34 0)
+			(at 304.5364 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15726,7 +16524,7 @@
 	)
 	(global_label "PEG_CTX_GRX_3N"
 		(shape input)
-		(at 356.87 162.56 180)
+		(at 323.85 162.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15736,7 +16534,7 @@
 		)
 		(uuid "b47e2b07-b20c-45b1-8653-deded0840827")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 162.56 0)
+			(at 304.5364 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15814,7 +16612,7 @@
 	)
 	(global_label "PEG_CTX_GRX_15N"
 		(shape input)
-		(at 356.87 223.52 180)
+		(at 323.85 220.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15824,7 +16622,7 @@
 		)
 		(uuid "b813ad50-0da5-49a8-96b0-e9739aa1064f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.3469 223.52 0)
+			(at 303.3874 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15858,7 +16656,7 @@
 	)
 	(global_label "PEG_CTX_GRX_5P"
 		(shape input)
-		(at 356.87 170.18 180)
+		(at 323.85 170.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15868,7 +16666,7 @@
 		)
 		(uuid "bbb7687a-ea72-4165-8f3d-eec750f55b18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 170.18 0)
+			(at 304.5969 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15924,7 +16722,7 @@
 	)
 	(global_label "PEG_CRX_GTX_8N"
 		(shape input)
-		(at 393.7 187.96 0)
+		(at 393.7 185.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15934,7 +16732,7 @@
 		)
 		(uuid "bf6505be-9fc1-4680-9006-073cd670c2b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 187.96 0)
+			(at 412.9531 185.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15990,7 +16788,7 @@
 	)
 	(global_label "PEG_CTX_GRX_11P"
 		(shape input)
-		(at 356.87 200.66 180)
+		(at 323.85 200.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16000,7 +16798,7 @@
 		)
 		(uuid "c4ee3895-38ca-4f85-a159-734179e748ac")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 200.66 0)
+			(at 303.3874 200.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16166,7 +16964,7 @@
 	)
 	(global_label "PEG_CTX_GRX_9N"
 		(shape input)
-		(at 356.87 193.04 180)
+		(at 323.85 193.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16176,7 +16974,7 @@
 		)
 		(uuid "cd7acbf9-b273-4583-b6cd-83f5996f28bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 193.04 0)
+			(at 304.5364 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16210,7 +17008,7 @@
 	)
 	(global_label "PEG_CRX_GTX_7P"
 		(shape input)
-		(at 393.7 180.34 0)
+		(at 393.7 182.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16220,7 +17018,7 @@
 		)
 		(uuid "cfa5098f-c415-4459-8a5f-d95fcfd13712")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 180.34 0)
+			(at 413.0136 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16276,7 +17074,7 @@
 	)
 	(global_label "PEG_CRX_GTX_4P"
 		(shape input)
-		(at 393.7 165.1 0)
+		(at 393.7 167.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16286,7 +17084,7 @@
 		)
 		(uuid "d0f25b3e-5c81-46a9-a6f0-0bc4fa31a38a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 412.9531 165.1 0)
+			(at 413.0136 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16496,7 +17294,7 @@
 	)
 	(global_label "PEG_CTX_GRX_0N"
 		(shape input)
-		(at 356.87 147.32 180)
+		(at 323.85 147.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16506,7 +17304,7 @@
 		)
 		(uuid "e37d950f-902e-4ab5-b302-9aa29e7a7797")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.5564 147.32 0)
+			(at 304.5364 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16782,7 +17580,7 @@
 	)
 	(global_label "PEG_CTX_GRX_15P"
 		(shape input)
-		(at 356.87 220.98 180)
+		(at 323.85 223.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16792,7 +17590,7 @@
 		)
 		(uuid "f2f03087-37c9-4976-a543-463b18a81024")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 336.4074 220.98 0)
+			(at 303.3269 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16804,7 +17602,7 @@
 	)
 	(global_label "PEG_CTX_GRX_4P"
 		(shape input)
-		(at 356.87 165.1 180)
+		(at 323.85 165.1 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16814,7 +17612,7 @@
 		)
 		(uuid "f3dedb84-e00a-4109-a003-3005f19ff7bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 165.1 0)
+			(at 304.5969 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16890,7 +17688,7 @@
 			)
 		)
 	)
-	(global_label "PEG_CTX_GRX__1N"
+	(global_label "PEG_CTX_GRX_1N"
 		(shape input)
 		(at 167.64 95.25 0)
 		(fields_autoplaced yes)
@@ -16902,7 +17700,7 @@
 		)
 		(uuid "f7f4676f-b8e8-4205-a671-e5d4eab8ef55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.9212 95.25 0)
+			(at 186.9536 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17024,7 +17822,7 @@
 	)
 	(global_label "PEG_CTX_GRX_3P"
 		(shape input)
-		(at 356.87 160.02 180)
+		(at 323.85 160.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17034,7 +17832,7 @@
 		)
 		(uuid "fdc96fb4-9ec5-4018-84c3-f7ac22e0e4aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 337.6169 160.02 0)
+			(at 304.5969 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17046,7 +17844,7 @@
 	)
 	(global_label "PEG_CRX_GTX_5N"
 		(shape input)
-		(at 393.7 172.72 0)
+		(at 393.7 170.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17056,7 +17854,7 @@
 		)
 		(uuid "ff29abcb-5c93-4c47-8aae-50f5731a6466")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 413.0136 172.72 0)
+			(at 412.9531 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17069,7 +17867,7 @@
 	(rule_area
 		(polyline
 			(pts
-				(xy 358.14 142.24) (xy 335.28 142.24) (xy 335.28 227.33) (xy 358.14 227.33)
+				(xy 325.12 142.24) (xy 302.26 142.24) (xy 302.26 227.33) (xy 325.12 227.33)
 			)
 			(stroke
 				(width 0)
@@ -17131,7 +17929,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 335.28 142.24 0)
+		(at 302.26 142.24 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17141,7 +17939,7 @@
 		)
 		(uuid "ffc53129-68de-46b9-8761-fbcb8c5cd535")
 		(property "Netclass" "PCIe_85R"
-			(at 335.9785 139.7 0)
+			(at 302.9585 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17150,13 +17948,107 @@
 			)
 		)
 		(property "Component Class" ""
-			(at 765.81 -24.13 0)
+			(at 732.79 -24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 					(italic yes)
 				)
 				(justify left)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 170.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00a084ce-7c17-4ff7-b8c6-f4c3518eb3a0")
+		(property "Reference" "C15"
+			(at 332.232 169.418 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 169.418 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 170.18 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "59f0269c-8fd4-43e5-a0de-acbcc4de2ed0")
+		)
+		(pin "1"
+			(uuid "97abee65-d155-479f-b110-a2b660941abb")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C15")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -17174,7 +18066,7 @@
 			(at 344.17 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17183,7 +18075,7 @@
 			(at 344.17 69.85 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17227,6 +18119,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.8805 208.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "027baf15-6d91-4a45-b2e5-a7aa32198b65")
+		(property "Reference" "C30"
+			(at 336.1025 207.518 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.9925 207.518 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.8805 208.28 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3d7dd580-0043-4cc6-bb3a-7d47d7c241e7")
+		)
+		(pin "1"
+			(uuid "3d7a3940-b7e4-47c9-8346-b9b01a0dd79f")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-capacitor:0603,1uF,50V,X5R ")
 		(at 323.85 83.82 0)
 		(mirror y)
@@ -17240,7 +18226,7 @@
 			(at 321.31 82.5499 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17249,7 +18235,7 @@
 			(at 321.31 85.0899 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17337,7 +18323,7 @@
 			(at 102.87 213.3599 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17346,7 +18332,7 @@
 			(at 102.87 215.8999 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17434,7 +18420,7 @@
 			(at 121.92 194.31 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17443,7 +18429,7 @@
 			(at 121.92 185.42 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17499,7 +18485,7 @@
 			(at 374.65 238.76 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17508,7 +18494,7 @@
 			(at 374.65 235.966 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17565,7 +18551,7 @@
 			(at 227.33 223.5199 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17574,7 +18560,7 @@
 			(at 227.33 226.0599 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17649,6 +18635,194 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 157.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10f53050-6545-4dc9-bdcf-4e5336aa3b45")
+		(property "Reference" "C10"
+			(at 336.042 156.718 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 156.718 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 157.48 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "aafcc8c9-7f71-4db4-9366-e956f1b8bb63")
+		)
+		(pin "1"
+			(uuid "df9adc32-b286-471f-a92d-173371f85d55")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 180.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16bec125-4176-4769-a0db-0a3069fd43a8")
+		(property "Reference" "C19"
+			(at 332.232 179.578 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 179.578 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 180.34 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "386cace0-1354-4726-806d-b3ced3119482")
+		)
+		(pin "1"
+			(uuid "588e6e8d-e9cb-4198-99c7-95af081b7a9d")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 100.33 226.06 0)
 		(unit 1)
@@ -17661,7 +18835,7 @@
 			(at 100.33 232.41 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17670,7 +18844,7 @@
 			(at 100.33 229.616 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17714,6 +18888,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 160.02 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "18e940b0-fda1-4054-8495-64daf76dc242")
+		(property "Reference" "C11"
+			(at 332.232 159.258 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 159.258 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 160.02 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2b1e8bcd-071f-4681-a6d6-4911fb73006c")
+		)
+		(pin "1"
+			(uuid "94fddf50-8c1d-4c6c-b39d-89e65fb77220")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 184.15 175.26 0)
 		(unit 1)
@@ -17726,7 +18994,7 @@
 			(at 184.15 179.07 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17735,7 +19003,7 @@
 			(at 184.15 171.704 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17791,7 +19059,7 @@
 			(at 341.63 90.17 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17800,7 +19068,7 @@
 			(at 341.63 87.376 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -17857,7 +19125,7 @@
 			(at 238.76 223.5199 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17866,7 +19134,7 @@
 			(at 238.76 226.0599 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -17955,7 +19223,7 @@
 			(at 236.22 217.17 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -17964,7 +19232,7 @@
 			(at 236.22 208.28 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18008,6 +19276,194 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 203.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2270876b-92d8-4371-96b1-3ec0bfd4ce3f")
+		(property "Reference" "C28"
+			(at 336.042 202.438 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 202.438 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 203.2 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0ad27388-9038-4d60-834c-e969c8b0ef15")
+		)
+		(pin "1"
+			(uuid "513ba26d-365c-4c1c-8d0a-41f2050f6dea")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 149.86 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2d7a2078-4cd4-4d8a-958c-76b1fd34c055")
+		(property "Reference" "C7"
+			(at 332.232 149.098 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 149.098 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 149.86 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2fb0ff41-9b30-4013-aeba-0b23a47862a3")
+		)
+		(pin "1"
+			(uuid "c0272dc9-4808-4a74-ae1e-6fc45361a565")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 368.3 88.9 0)
 		(unit 1)
@@ -18021,7 +19477,7 @@
 			(at 368.3 92.71 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -18030,7 +19486,7 @@
 			(at 368.3 83.82 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18087,7 +19543,7 @@
 			(at 259.08 214.63 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18095,7 +19551,7 @@
 			(at 259.08 217.17 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18173,7 +19629,7 @@
 			(at 377.19 87.6299 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -18182,7 +19638,7 @@
 			(at 377.19 90.1699 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -18257,35 +19713,32 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 100.33 251.46 0)
-		(mirror x)
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 198.12 90)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3677daea-85f6-4795-86a1-999b0785a04f")
-		(property "Reference" "TP2"
-			(at 102.87 256.0321 0)
+		(uuid "370fac07-15a2-4942-a1d1-925cbf4cea02")
+		(property "Reference" "C26"
+			(at 336.042 197.358 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 102.87 253.4921 0)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 197.358 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 105.41 251.46 0)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18293,8 +19746,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 105.41 251.46 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18302,22 +19755,146 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "test point"
-			(at 100.33 251.46 0)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 198.12 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 198.12 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 198.12 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "96baae6a-dc9c-4c13-be29-a485730f3bde")
 		)
 		(pin "1"
-			(uuid "c6ebc971-f374-4ca2-8dbb-ef605af9f8f9")
+			(uuid "0bc29ac6-ac61-473b-acde-dcd98de81d99")
 		)
 		(instances
 			(project "DGFFAdapter"
 				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
-					(reference "TP2")
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 177.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d7a96a6-f3cc-4c28-8434-c721111d2e8d")
+		(property "Reference" "C18"
+			(at 336.042 177.038 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 177.038 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 177.8 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e00f2baa-8d1f-48ca-94e0-bbd01b962ee4")
+		)
+		(pin "1"
+			(uuid "27eec536-eae3-429f-aaaa-e80df1ec9218")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -18337,7 +19914,7 @@
 			(at 378.46 80.01 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18345,7 +19922,7 @@
 			(at 378.46 82.55 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18419,6 +19996,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 154.94 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "42a8369c-a282-4118-8a5b-10a9e9f90ea5")
+		(property "Reference" "C9"
+			(at 332.232 154.178 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 154.178 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 154.94 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ddb4fc84-ff78-4b42-a024-a1152200ca73")
+		)
+		(pin "1"
+			(uuid "607f6e9f-b61f-43b4-8df6-aa59512a38bb")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-resistor:0603,0")
 		(at 355.6 137.16 90)
 		(unit 1)
@@ -18426,21 +20097,20 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "42d9ef52-c6af-484a-9041-4630ba474001")
 		(property "Reference" "R13"
-			(at 355.6 132.08 90)
+			(at 355.6 137.16 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
 		(property "Value" "0603,0"
-			(at 355.6 134.62 90)
+			(at 355.6 135.636 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18528,7 +20198,7 @@
 			(at 134.62 220.9799 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -18537,7 +20207,7 @@
 			(at 134.62 223.5199 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -18625,7 +20295,7 @@
 			(at 235.585 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18633,7 +20303,7 @@
 			(at 235.585 81.28 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18878,6 +20548,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 193.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a79f95c-edd9-4ece-96b4-d42376b49568")
+		(property "Reference" "C24"
+			(at 336.042 192.278 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 192.278 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 193.04 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "88703ac1-9f8a-483d-b36b-9ecee1e072d3")
+		)
+		(pin "1"
+			(uuid "ec43a1f6-1766-417a-a7ed-22edd170375b")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 38.1 181.61 0)
 		(unit 1)
@@ -18891,7 +20655,7 @@
 			(at 38.1 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -18900,7 +20664,7 @@
 			(at 38.1 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -18944,6 +20708,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 218.44 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4d8288dd-b318-428a-acfc-a4387b32a8b0")
+		(property "Reference" "C34"
+			(at 336.042 217.678 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 217.678 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 218.44 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e0d03712-aae4-4502-92b7-1f6784714c74")
+		)
+		(pin "1"
+			(uuid "fa41e209-eb1e-46fb-b02f-61365657c74f")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-resistor:0603,5.1k")
 		(at 27.94 200.66 0)
 		(unit 1)
@@ -18957,7 +20815,7 @@
 			(at 30.48 199.3899 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -18966,7 +20824,7 @@
 			(at 30.48 201.9299 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -19053,7 +20911,7 @@
 			(at 332.74 93.98 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -19062,7 +20920,7 @@
 			(at 332.74 91.186 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19119,7 +20977,7 @@
 			(at 105.41 255.27 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19127,7 +20985,7 @@
 			(at 105.41 252.73 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19201,6 +21059,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 187.96 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "561d174b-04ae-45cd-ac17-656cfbf50c18")
+		(property "Reference" "C22"
+			(at 336.042 187.198 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 187.198 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 187.96 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "99d95516-cd2d-46ea-ac22-ad414cb0fe25")
+		)
+		(pin "1"
+			(uuid "e641e387-97ca-42c9-850c-04fe5e3add96")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-resistor:0603,10k")
 		(at 177.8 213.36 0)
 		(mirror y)
@@ -19215,7 +21167,7 @@
 			(at 175.26 212.0899 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -19224,7 +21176,7 @@
 			(at 175.26 214.6299 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -19313,7 +21265,7 @@
 			(at 134.62 228.5999 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -19322,7 +21274,7 @@
 			(at 134.62 231.1399 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -19410,7 +21362,7 @@
 			(at 316.5475 85.09 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19418,7 +21370,7 @@
 			(at 316.5475 82.55 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19465,6 +21417,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 162.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "61754cca-ca9b-48ee-9b81-ee7fb1918e77")
+		(property "Reference" "C12"
+			(at 336.042 161.798 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 161.798 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 162.56 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "509add53-e0db-47a2-9dc2-debfe3f33631")
+		)
+		(pin "1"
+			(uuid "0d60767e-8a78-4170-adc3-38d717112e1b")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DGFFAdapterLibrary_RevA:JDGFF")
 		(at 130.81 83.82 0)
 		(unit 1)
@@ -19478,7 +21524,7 @@
 			(at 146.685 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19486,7 +21532,7 @@
 			(at 146.685 81.28 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19731,6 +21777,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 210.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "69bca34e-850a-46a8-bc91-6a1776bce45d")
+		(property "Reference" "C31"
+			(at 332.232 210.058 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 210.058 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 210.82 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "589db9ed-92f4-4eb8-809d-7734163e61b6")
+		)
+		(pin "1"
+			(uuid "9392795c-8e9e-4306-9225-fed211a0a102")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 128.27 181.61 0)
 		(unit 1)
@@ -19744,7 +21884,7 @@
 			(at 128.27 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -19753,7 +21893,7 @@
 			(at 128.27 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19810,7 +21950,7 @@
 			(at 330.2 22.86 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -19819,7 +21959,7 @@
 			(at 331.47 22.7329 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify right)
 			)
@@ -19877,7 +22017,7 @@
 			(at 121.92 215.9 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -19886,7 +22026,7 @@
 			(at 121.92 214.63 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19943,7 +22083,7 @@
 			(at 254 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -19952,7 +22092,7 @@
 			(at 254 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -19996,6 +22136,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 172.72 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7053a2cf-d2a3-4487-a09b-372e36bffb16")
+		(property "Reference" "C16"
+			(at 336.042 171.958 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 171.958 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 172.72 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "604e4467-9c92-4a1a-8648-96e5a1201a15")
+		)
+		(pin "1"
+			(uuid "445a5a1b-f43b-4d17-a158-2ae61d1a2b25")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 137.16 218.44 0)
 		(mirror y)
@@ -20010,7 +22244,7 @@
 			(at 137.16 222.25 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -20019,7 +22253,7 @@
 			(at 137.16 213.36 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -20063,6 +22297,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 167.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "70bd23b8-8fe9-439b-a926-bad297b12c4b")
+		(property "Reference" "C14"
+			(at 336.042 166.878 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 166.878 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 167.64 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "13049c80-70b8-4682-840a-8842c501b46e")
+		)
+		(pin "1"
+			(uuid "3269caab-6139-4775-b009-3058c1120d13")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Bus_PCI_Express_x16")
 		(at 374.65 162.56 0)
 		(unit 1)
@@ -20076,7 +22404,7 @@
 			(at 376.8441 229.87 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -20085,7 +22413,7 @@
 			(at 376.8441 232.41 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -20619,6 +22947,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.0705 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "739b0a14-f303-4f6a-9cfa-6dfe00ab916c")
+		(property "Reference" "C29"
+			(at 332.2925 204.978 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.1825 204.978 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.0705 205.74 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e524ed5e-2b7d-47d7-8a52-b840249f5930")
+		)
+		(pin "1"
+			(uuid "8db5a7c5-d64c-41d1-b796-8bbad8777d7e")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-resistor:0603,10k")
 		(at 236.22 217.17 0)
 		(unit 1)
@@ -20632,7 +23054,7 @@
 			(at 238.76 215.8999 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -20641,7 +23063,7 @@
 			(at 238.76 218.4399 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -20716,6 +23138,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 152.4 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c45c014-5a42-4724-8fa7-b94d17e322c5")
+		(property "Reference" "C8"
+			(at 336.042 151.638 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 151.638 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 152.4 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "caa493f6-d53b-4ee1-9032-ac16ad72c2a4")
+		)
+		(pin "1"
+			(uuid "32eb185c-f2f4-4592-aa02-c73e6a140113")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 374.65 83.82 0)
 		(mirror y)
@@ -20730,7 +23246,7 @@
 			(at 374.65 87.63 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -20739,7 +23255,7 @@
 			(at 374.65 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -20783,6 +23299,194 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 190.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7e5d77ca-884b-4712-87dd-36a4e293a931")
+		(property "Reference" "C23"
+			(at 332.232 189.738 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 189.738 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 190.5 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a3dd43d5-2485-4240-9787-ba78f5bf034f")
+		)
+		(pin "1"
+			(uuid "780f98e9-7cda-4b07-818f-b9f31dd8a69a")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 147.32 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7faaf9ba-834e-4d77-a28c-04080ebc1ac8")
+		(property "Reference" "C6"
+			(at 336.042 146.558 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 146.558 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 147.32 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4489ed8c-e870-4258-8700-f46de5b3dea8")
+		)
+		(pin "1"
+			(uuid "5795f267-0160-4de9-bd35-d5d7e7f644b2")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 48.26 223.52 0)
 		(mirror y)
@@ -20797,7 +23501,7 @@
 			(at 48.26 227.33 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -20806,7 +23510,7 @@
 			(at 48.26 218.44 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -20850,6 +23554,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 195.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8386810c-5139-488e-a8f1-499475ac10dd")
+		(property "Reference" "C25"
+			(at 332.232 194.818 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 194.818 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 195.58 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "04ebec23-0dab-467e-a3dc-bc29f5b2b096")
+		)
+		(pin "1"
+			(uuid "e1d7441d-c70d-4b97-bf39-912f08ea26e0")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 97.79 175.26 0)
 		(unit 1)
@@ -20862,7 +23660,7 @@
 			(at 97.79 179.07 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -20871,7 +23669,7 @@
 			(at 97.79 171.704 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -20915,6 +23713,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.7916 223.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86ad25c9-818e-4c2c-913b-adb4830e8ac9")
+		(property "Reference" "C36"
+			(at 336.0136 222.758 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.9036 222.758 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.7916 223.52 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c1e7e2f0-83cb-4263-8354-22b0be8aad5d")
+		)
+		(pin "1"
+			(uuid "0b65757a-6a6e-4868-9c9a-7e47654aa9f8")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-resistor:0603,100k")
 		(at 48.26 227.33 0)
 		(unit 1)
@@ -20928,7 +23820,7 @@
 			(at 50.8 226.0599 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -20937,7 +23829,7 @@
 			(at 50.8 228.5999 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21025,7 +23917,7 @@
 			(at 332.74 69.85 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21033,7 +23925,7 @@
 			(at 332.74 72.39 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21102,7 +23994,7 @@
 			(at 56.515 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21110,7 +24002,7 @@
 			(at 56.515 81.28 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21367,7 +24259,7 @@
 			(at 17.78 177.8 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -21376,7 +24268,7 @@
 			(at 17.78 170.18 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21433,7 +24325,7 @@
 			(at 344.17 80.0099 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21442,7 +24334,7 @@
 			(at 344.17 82.5499 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21517,6 +24409,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "93fe07ca-c2da-462a-9732-8f0ca32395f9")
+		(property "Reference" "C27"
+			(at 332.232 199.898 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 199.898 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 200.66 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "27d2d33f-45f0-45d8-bc6b-344cb7cef0ab")
+		)
+		(pin "1"
+			(uuid "215180b2-a1f1-41a7-af59-d98d94a6b608")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "jlcpcb-basic-capacitor:0603,1uF,50V,X5R ")
 		(at 121.92 205.74 0)
 		(unit 1)
@@ -21530,7 +24516,7 @@
 			(at 124.46 204.4699 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21539,7 +24525,7 @@
 			(at 124.46 207.0099 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21627,7 +24613,7 @@
 			(at 102.87 241.8079 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -21636,12 +24622,12 @@
 			(at 102.87 244.3479 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 105.41 246.38 0)
 			(effects
 				(font
@@ -21693,7 +24679,7 @@
 			(at 177.8 229.87 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21701,7 +24687,7 @@
 			(at 177.8 232.41 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21767,7 +24753,7 @@
 			(at 224.79 234.95 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -21776,7 +24762,7 @@
 			(at 224.79 233.68 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21834,7 +24820,7 @@
 			(at 382.27 87.63 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -21843,7 +24829,7 @@
 			(at 382.27 78.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21894,21 +24880,20 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9a4d4da6-bf3c-46a3-bcc4-b010c647f4bc")
 		(property "Reference" "R14"
-			(at 355.6 134.62 90)
+			(at 355.6 139.7 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
 		(property "Value" "0603,0"
-			(at 355.6 137.16 90)
+			(at 355.6 141.224 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -21995,7 +24980,7 @@
 			(at 100.33 214.63 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22004,7 +24989,7 @@
 			(at 100.33 205.74 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22061,7 +25046,7 @@
 			(at 102.87 220.9799 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22070,7 +25055,7 @@
 			(at 102.87 223.5199 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22158,7 +25143,7 @@
 			(at 228.6 215.9 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22166,7 +25151,7 @@
 			(at 228.6 218.44 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22253,7 +25238,7 @@
 			(at 124.46 193.0399 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22262,7 +25247,7 @@
 			(at 124.46 195.5799 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22337,6 +25322,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 333.9816 220.98 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac9b8072-f6ef-4a6d-ad16-0bbabd6d2a25")
+		(property "Reference" "C35"
+			(at 332.2036 220.218 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.0936 220.218 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 333.9816 220.98 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4cfd1b38-66a8-4ece-8eb1-3e3024beaa23")
+		)
+		(pin "1"
+			(uuid "7468e3c9-346e-452a-ad4c-38b275cd4b28")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 236.22 228.6 0)
 		(unit 1)
@@ -22350,7 +25429,7 @@
 			(at 236.22 234.95 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22359,7 +25438,7 @@
 			(at 236.22 233.68 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22415,7 +25494,7 @@
 			(at 323.85 92.71 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22424,7 +25503,7 @@
 			(at 323.85 89.916 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22468,6 +25547,355 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 100.33 251.46 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad99628e-5ed4-40aa-a3de-3a97ae3d6eaa")
+		(property "Reference" "TP2"
+			(at 102.87 253.492 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 102.87 256.032 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
+			(at 95.25 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 100.33 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "284d72d4-b6b1-4eb3-9555-6a0331abefa8")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 182.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3ae53f5-86ee-47bf-919c-7bac853ef01c")
+		(property "Reference" "C20"
+			(at 336.042 182.118 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 182.118 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 182.88 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "76c8e0bb-de15-431a-a91f-18543f705b88")
+		)
+		(pin "1"
+			(uuid "9871de52-01fe-408a-867f-8d63ecd5b459")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 175.26 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b494edb3-e01d-42a1-ad1f-af5cd2f22b7e")
+		(property "Reference" "C17"
+			(at 332.232 174.498 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 174.498 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 175.26 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "55d7be08-fd61-45c2-b43c-a7cbd244d5ca")
+		)
+		(pin "1"
+			(uuid "6b6f0e64-77e2-456c-b109-2e2233cad12b")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 215.9 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8edd8df-da9b-486e-bc65-4be602a3ddc9")
+		(property "Reference" "C33"
+			(at 332.232 215.138 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 215.138 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 215.9 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8be6c7f0-5359-4ef6-980b-08569b917bee")
+		)
+		(pin "1"
+			(uuid "eb1a6764-9f6f-4961-b4bb-c3b7b70709d0")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 331.47 34.29 0)
 		(unit 1)
@@ -22481,7 +25909,7 @@
 			(at 331.47 38.1 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22490,7 +25918,7 @@
 			(at 331.47 29.21 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22547,7 +25975,7 @@
 			(at 30.48 207.0099 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22556,7 +25984,7 @@
 			(at 30.48 209.5499 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -22645,7 +26073,7 @@
 			(at 177.8 213.36 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22654,7 +26082,7 @@
 			(at 177.8 204.47 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22711,7 +26139,7 @@
 			(at 27.94 217.17 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22720,7 +26148,7 @@
 			(at 27.94 215.9 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22764,6 +26192,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 337.82 213.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c3b3e7a1-45ec-4350-a303-92c7f0d112c6")
+		(property "Reference" "C32"
+			(at 336.042 212.598 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 344.932 212.598 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 337.82 213.36 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d954f114-d709-4bc0-ae49-d705fcd14e55")
+		)
+		(pin "1"
+			(uuid "334deca7-ada3-431b-9ceb-80e1d5e4fa5b")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 104.14 175.26 0)
 		(unit 1)
@@ -22776,7 +26298,7 @@
 			(at 104.14 179.07 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22785,7 +26307,7 @@
 			(at 103.632 171.704 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22842,7 +26364,7 @@
 			(at 105.41 242.57 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22850,7 +26372,7 @@
 			(at 105.41 245.11 90)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22938,7 +26460,7 @@
 			(at 309.88 76.2 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -22947,7 +26469,7 @@
 			(at 309.88 67.31 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -22991,6 +26513,100 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 185.42 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb275367-8b25-49b4-b642-9a06215e8b65")
+		(property "Reference" "C21"
+			(at 332.232 184.658 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 184.658 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 185.42 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4c5918e4-ca92-4502-9b4c-34fd0b9fbd14")
+		)
+		(pin "1"
+			(uuid "d4954631-aaea-4bf0-a9ed-593e727993e4")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 217.17 181.61 0)
 		(unit 1)
@@ -23004,7 +26620,7 @@
 			(at 217.17 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23013,7 +26629,7 @@
 			(at 217.17 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23070,7 +26686,7 @@
 			(at 347.98 28.2955 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -23079,7 +26695,7 @@
 			(at 347.98 30.8355 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -23161,7 +26777,7 @@
 			(at 165.1 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23170,7 +26786,7 @@
 			(at 165.1 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23214,6 +26830,194 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e42f7dd1-8544-4a42-b97f-9a26a154c359")
+		(property "Reference" "C13"
+			(at 332.232 164.338 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 164.338 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 165.1 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bdf48a30-c50a-408d-b43a-6827e885acb0")
+		)
+		(pin "1"
+			(uuid "6d384c2f-6636-4918-ac6f-cafec93206ac")
+		)
+		(instances
+			(project "DGFFAdapter"
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb-basic-capacitor:0402,220nF,16V,X7R ")
+		(at 334.01 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eaab98b5-eda0-4aa6-aa7a-3fb1bec3445e")
+		(property "Reference" "C5"
+			(at 332.232 144.018 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "0402,220nF,16V,X7R"
+			(at 341.122 144.018 90)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "C_0402_1005Metric"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810251021_Samsung-Electro-Mechanics-CL05B224KO5NNNC-_C16772.pdf"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "16V 220nF X7R   10% 0402 Multilayer Ceramic Capacitors MLCC - SMD SMT ROHS"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFG" "Samsung Electro-Mechanics"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFGPN" "CL05B224KO5NNNC"
+			(at 334.01 144.78 0)
+			(effects
+				(font
+					(size 0.001 0.001)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "45246195-848e-4f45-a45c-db6ffa882ca1")
+		)
+		(pin "1"
+			(uuid "ec8d2d48-d62f-4779-8987-233df52a58c8")
+		)
+		(instances
+			(project ""
+				(path "/352d7abe-fc72-4473-8b68-62eecf44f496"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N5819WS")
 		(at 316.23 73.66 180)
 		(unit 1)
@@ -23227,7 +27031,7 @@
 			(at 316.5475 67.31 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23235,7 +27039,7 @@
 			(at 316.5475 69.85 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23295,7 +27099,7 @@
 			(at 345.44 49.53 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23304,7 +27108,7 @@
 			(at 345.313 48.26 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23360,7 +27164,7 @@
 			(at 137.16 240.03 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23369,7 +27173,7 @@
 			(at 137.16 237.236 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23426,7 +27230,7 @@
 			(at 74.93 187.96 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23435,7 +27239,7 @@
 			(at 74.93 186.69 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
@@ -23493,7 +27297,7 @@
 			(at 304.8 81.28 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(hide yes)
 			)
@@ -23502,7 +27306,7 @@
 			(at 304.8 72.39 0)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 			)
 		)
