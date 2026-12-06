@@ -2,6 +2,9 @@
 
 The goal is simple-- make the Dell DGFF GPU work on PCIe x16 slots. The DGFF GPUs are cheap on eBay, and they're significantly smaller than other GPUs. They could be great for smaller PCs. 
 
+![](./Documentation/Images/DGFF_RTX3000_ebay.png)
+> Look at this thing! It's an RTX 3000 for $120 on ebay...
+
 First, if we want to make our own DGFF breakout, we must understand how interface works. Let's first look at the mechanical component, since that's accessible from pictures on Google.
 
 The Dell Precision 7740 is one laptop that pops up a lot as supporting the DGFF modules. Let's take a look at how it's made. There's 4 LGA-style pads right above the CPU. Looking at teardown videos, it seems that the first 3 connectors on the left are for AMD/Nvidia GPUs, and the 4th connector on the right is for Intel graphics (later referred to as UMA in the schematics). It looks awfully similar to the Framework 16's GPU implementation. Let's compare the two.
@@ -16,5 +19,11 @@ To get the FX-beam connector that Dell uses, we'll have to dive into the motherb
 ![](./Documentation/Images/FXBeam_68P_Excel.png)
 > FX-Beam 68P pad layout, shown in Excel. The blue is for the power / data pads, and the orange is for the mechanical holes.
 
-![](./Documentation/Images/DGFFPinout.png)
+The Precision 5730 schematic also has the pinout listed for the DGFF connectors. I'm not including DGFF 4 since that's reserved for the UMA graphics. Most of the signals are recognizable-- some eDP and DP, some PCIe, and some power. There's a few pins that aren't part of either though, and we'll have to dig into those deeper. They're labeled as GPIO Input / Output. 
 
+![](./Documentation/Images/DGFFPinout.png)
+> DGFF pinout on the Precision 7540
+
+|yes|yes|yes|
+|-|-|-|
+|![](./Documentation/Images/7740Pinout.png)
